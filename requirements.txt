@@ -1,0 +1,50 @@
+# === Core AI orchestration for Legal Research ===
+crewai
+crewai-tools
+
+# === LLM integrations ===
+langchain
+langchain-community
+langchain-google-genai
+
+# === Environment management ===
+python-dotenv
+
+# === Legal research specific ===
+# For legal document processing
+PyPDF2
+python-docx
+pdfplumber
+
+# === Web scraping for legal databases ===
+requests
+beautifulsoup4
+selenium
+
+# === Data processing & analysis ===
+pandas
+numpy
+PyYAML
+
+# === Text processing for legal documents ===
+nltk
+spacy
+textblob
+
+# === Output formatting ===
+rich
+tqdm
+markdown
+
+# === File handling ===
+pathlib
+
+# === Date and time utilities ===
+python-dateutil
+
+# === Legal citation processing ===
+regex
+
+# === Optional: For advanced legal text analysis ===
+# transformers  # For legal NLP models
+# scikit-learn  # For legal document classification
